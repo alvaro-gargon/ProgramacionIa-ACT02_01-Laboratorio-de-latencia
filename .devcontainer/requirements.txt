@@ -1,0 +1,22 @@
+# Imagen carlostessier/ceiabd:pythonbase_latest (Python 3.12) - revisión 2026-10-14
+# Mismo set de librerías que la versión anterior (3.11-bullseye), versiones fijadas para reproducibilidad.
+numpy==1.26.4
+pandas==2.2.3
+matplotlib==3.9.2
+scikit-learn==1.5.2
+scipy==1.14.1
+seaborn==0.13.2
+bokeh==3.6.0
+shap==0.46.0
+xgboost==2.1.1
+lightgbm==4.5.0
+nltk==3.9.1
+ipykernel==6.29.5
+panel==1.5.2
+lxml==5.3.0
+openpyxl==3.1.5
+tensorflow==2.17.0
+keras==3.5.0
+torch==2.4.1
+transformers==4.44.2
+sentencepiece==0.2.0
